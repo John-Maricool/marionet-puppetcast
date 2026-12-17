@@ -1,0 +1,61 @@
+{
+ "accent": "#FFB020",
+ "ink": "#14161C",
+ "paper": "#FFFFFF",
+ "titles": "drop",
+ "subtitles": "box",
+ "fonts": {
+  "title": "Archivo Black",
+  "text": "Poppins"
+ },
+ "grain": 0,
+ "captions": {
+  "tall": [
+   4,
+   21
+  ],
+  "wide": [
+   8,
+   42
+  ]
+ },
+ "signs": [
+  [
+   "CORNER SHOP",
+   "GROCERIES",
+   "#B3262E",
+   "#FFE9B0"
+  ],
+  [
+   "CITY CUTS",
+   "BARBER",
+   "#1F4E79",
+   "#FFFFFF"
+  ],
+  [
+   "GREEN CROSS",
+   "PHARMACY",
+   "#1F7A4E",
+   "#FFFFFF"
+  ],
+  [
+   "SUNNY CAFE",
+   "FOOD & DRINKS",
+   "#D9822B",
+   "#3A1420"
+  ]
+ ],
+ "stalls": [
+  "FRUITS",
+  "FLOWERS",
+  "COLD DRINKS"
+ ],
+ "poster": "KEEP GOING",
+ "bus": {
+  "color": "#4E9BB5",
+  "stripes": false,
+  "slogan": "CITY LINE"
+ },
+ "cast": {},
+ "fontFiles": []
+}

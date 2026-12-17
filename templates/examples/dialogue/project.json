@@ -1,0 +1,42 @@
+{
+ "slug": "talk-test",
+ "title": "The morning after",
+ "format": "short",
+ "voice": {
+  "provider": "kokoro",
+  "voice_id": "af_heart, am_michael",
+  "model": "kokoro-v1.0"
+ },
+ "wpm": 155,
+ "tail": 1.4,
+ "music": "music/lofi.wav",
+ "music_lufs": -29,
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:tobi",
+   "to": "5:me",
+   "db": -40
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "2:i",
+   "off": -0.15,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "3:motivation",
+   "db": -24
+  },
+  {
+   "name": "stamp",
+   "at": "5:me",
+   "off": 0.25,
+   "db": -15
+  }
+ ],
+ "target_seconds": 17
+}

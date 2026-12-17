@@ -1,0 +1,108 @@
+{
+ "slug": "discipline-v3",
+ "title": "What is discipline?",
+ "format": "short",
+ "voice": {
+  "provider": "kokoro",
+  "voice_id": "am_michael",
+  "model": "kokoro-v1.0"
+ },
+ "wpm": 155,
+ "tail": 1.4,
+ "music": "music/lofi.wav",
+ "music_lufs": -25,
+ "beds": [
+  {
+   "name": "rain",
+   "from": "2:day",
+   "to": "4:and",
+   "db": -36
+  },
+  {
+   "name": "rain",
+   "from": "4:and",
+   "to": "5:discipline",
+   "db": -29
+  }
+ ],
+ "sfx": [
+  {
+   "name": "bell",
+   "at": 0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "1:wakes",
+   "off": -0.05,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "1:to",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "thunder",
+   "at": "2:raining",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "3:motivation",
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "3:stay",
+   "db": -21
+  },
+  {
+   "name": "creak",
+   "at": "4:ties",
+   "off": 0.1,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "4:shoes",
+   "off": 0.1,
+   "db": -18
+  },
+  {
+   "name": "splash",
+   "at": "4:and",
+   "off": 0.1,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "4:goes",
+   "off": 0.1,
+   "db": -18
+  },
+  {
+   "name": "splash",
+   "at": "4:anyway",
+   "db": -22
+  },
+  {
+   "name": "chime",
+   "at": "5:promise",
+   "db": -19
+  },
+  {
+   "name": "rise",
+   "at": "5:even",
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "5:it",
+   "off": 0.12,
+   "db": -13
+  }
+ ],
+ "target_seconds": 20
+}

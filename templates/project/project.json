@@ -1,0 +1,17 @@
+{
+ "slug": "",
+ "title": "",
+ "format": "short",
+ "voice": {
+  "provider": "elevenlabs",
+  "voice_id": "",
+  "model": "eleven_v3"
+ },
+ "wpm": 155,
+ "tail": 1.4,
+ "music": "",
+ "music_lufs": -23,
+ "beds": [],
+ "sfx": [],
+ "target_seconds": 50
+}
